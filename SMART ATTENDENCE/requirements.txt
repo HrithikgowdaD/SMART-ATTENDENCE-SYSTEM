@@ -1,0 +1,12 @@
+mysql-connector-python
+facenet-pytorch
+torch
+torchvision
+opencv-python
+numpy
+pandas
+streamlit
+twilio
+python-dotenv
+Pillow
+plotly
